@@ -321,7 +321,7 @@ The Service Worker (`sw.js`) pre-caches the app shell on install and uses a **ne
 - On every request it tries the network first and updates the cache with the fresh response
 - If the network fails it falls back to the cached version
 - Firebase, Cloudflare Worker, and OpenFoodFacts hosts are excluded from caching entirely, so API responses are never served stale
-- The cache is versioned (`trainer-v141`). Bumping this string on deploy busts the old cache and forces clients to download fresh assets
+- The cache is versioned (`trainer-v142`). Bumping this string on deploy busts the old cache and forces clients to download fresh assets
 
 Two lists drive the cache: `CORE` (HTML, CSS, JS, fonts, data — cached on install) and `ASSETS` (icons and muscle images — cached lazily).
 

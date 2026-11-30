@@ -45,7 +45,22 @@ export const exerciseData = {
         desc: 'Hits the lower chest and triceps heavily. Leaning forward shifts the emphasis to the chest.',
         tips: ['Lean forward 20–30 degrees', 'Lower until shoulder crease is at handle height', 'Flare elbows slightly', 'Full lockout at top'],
         yt: 'chest dips proper form tutorial',
-        gif: 'assets/exercises/chest/Chest-Dips.gif' }
+        gif: 'assets/exercises/chest/Chest-Dips.gif' },
+      { name: 'Push Up', sets: '3 sets × 10–20 reps',
+        desc: 'The classic bodyweight chest exercise. Builds the chest, front delts, and triceps while training core stability — no equipment needed.',
+        tips: ['Hands slightly wider than shoulder-width', 'Body in a straight line from head to heels', 'Lower until chest is just above the floor', 'Press up to full lockout without letting hips sag'],
+        yt: 'push up proper form tutorial',
+        gif: 'assets/exercises/chest/Push-Up.gif' },
+      { name: 'Machine Chest Press', sets: '3–4 sets × 8–12 reps',
+        desc: 'A seated machine press with a fixed path. Lets you push the chest hard without needing to balance the weight — great for beginners and for safe high-effort sets.',
+        tips: ['Adjust the seat so handles are at mid-chest height', 'Keep back and shoulder blades pressed into the pad', 'Press forward without locking elbows hard', 'Control the weight back until you feel a chest stretch'],
+        yt: 'seated machine chest press proper form tutorial',
+        gif: 'assets/exercises/chest/Machine-Chest-Press.gif' },
+      { name: 'Incline Machine Chest Press', sets: '3–4 sets × 8–12 reps',
+        desc: 'A plate-loaded incline press that targets the upper chest. The fixed path allows heavy, stable pressing without a spotter.',
+        tips: ['Set the seat so handles start at upper-chest level', 'Keep shoulder blades retracted against the pad', 'Press up and slightly forward in the machine path', 'Lower slowly to a full stretch each rep'],
+        yt: 'incline machine chest press hammer strength tutorial',
+        gif: 'assets/exercises/chest/Incline-Machine-Chest-Press.gif' }
     ]
   },
   back_upper: {
@@ -130,7 +145,17 @@ export const exerciseData = {
         desc: 'A machine row that builds mid-back thickness and lat width. The fixed path makes it beginner-friendly.',
         tips: ['Chest against the pad throughout', 'Pull handles to your sides', 'Squeeze shoulder blades at the end', 'Full stretch forward between reps'],
         yt: 'seated row machine back exercise tutorial',
-        gif: 'assets/exercises/back_lateral/Seated-Row-Machine.gif' }
+        gif: 'assets/exercises/back_lateral/Seated-Row-Machine.gif' },
+      { name: 'Assisted Pull Up', sets: '3 sets × 8–12 reps',
+        desc: 'A pull-up on an assisted machine where a counterweight lifts part of your bodyweight. The best way to build up to full pull-ups.',
+        tips: ['Kneel on the pad and grip the bar slightly wider than shoulders', 'More counterweight = easier — reduce it as you get stronger', 'Pull your chest toward the bar, elbows down and back', 'Lower slowly to a full hang each rep'],
+        yt: 'assisted pull up machine proper form tutorial',
+        gif: 'assets/exercises/back_lateral/Assisted-Pull-Up.gif' },
+      { name: 'One Arm Cable Pulldown', sets: '3 sets × 10–12 reps per arm',
+        desc: 'A single-arm pulldown that lets each lat work on its own. Allows a deeper stretch and stronger squeeze than a two-handed bar.',
+        tips: ['Sit or kneel facing the high cable with a single handle', 'Start with the arm fully extended overhead', 'Pull the elbow down to your side, not behind you', 'Let the lat stretch fully at the top of each rep'],
+        yt: 'one arm cable lat pulldown tutorial',
+        gif: 'assets/exercises/back_lateral/One-Arm-Cable-Pulldown.gif' }
     ]
   },
   back_lower: {
@@ -220,7 +245,22 @@ export const exerciseData = {
         desc: 'A dumbbell variation of the upright row. Allows a more natural wrist path and reduces shoulder impingement risk.',
         tips: ['Hold dumbbells in front of your thighs', 'Pull elbows up and out to the sides', 'Raise to about chin height', 'Lower with control — do not drop'],
         yt: 'dumbbell upright row tutorial',
-        gif: 'assets/exercises/shoulders/Dumbbell-Upright-Row.gif' }
+        gif: 'assets/exercises/shoulders/Dumbbell-Upright-Row.gif' },
+      { name: 'Machine Lateral Raise', sets: '3 sets × 12–15 reps',
+        desc: 'A machine version of the lateral raise. The pads on the arms keep tension on the side delts and remove any swinging.',
+        tips: ['Align your shoulders with the machine pivot point', 'Push the pads out with your elbows, not your hands', 'Raise to shoulder height and pause briefly', 'Lower slowly — do not let the stack slam'],
+        yt: 'machine lateral raise shoulder tutorial',
+        gif: 'assets/exercises/shoulders/Machine-Lateral-Raise.gif' },
+      { name: 'Band Front Lateral Raise', sets: '3 sets × 12–15 reps per arm',
+        desc: 'A resistance band raise that works the front and side delts. The band gets harder as you lift, keeping tension at the top. Great for home workouts.',
+        tips: ['Stand on the band and hold the other end in one hand', 'Raise the arm forward and slightly out to shoulder height', 'Keep a slight bend in the elbow', 'Lower slowly against the band’s pull'],
+        yt: 'resistance band front lateral raise tutorial',
+        gif: 'assets/exercises/shoulders/Band-Front-Lateral-Raise.gif' },
+      { name: 'Band Rear Delt Row', sets: '3 sets × 12–15 reps',
+        desc: 'A standing resistance band row with the elbows high, targeting the rear delts and upper back. Good for posture and shoulder health.',
+        tips: ['Anchor the band at chest height', 'Pull with elbows high and out to the sides', 'Squeeze the shoulder blades together at the end', 'Return slowly with control'],
+        yt: 'band rear delt row exercise tutorial',
+        gif: 'assets/exercises/shoulders/Band-Rear-Delt-Row.gif' }
     ]
   },
   biceps: {
@@ -310,7 +350,22 @@ export const exerciseData = {
         desc: 'A bodyweight tricep exercise using a bench. Accessible for all fitness levels.',
         tips: ['Hands on bench edge behind you', 'Feet on the floor or elevated on another bench', 'Lower until elbows reach 90 degrees', 'Press up to full lockout'],
         yt: 'bench dips tricep exercise tutorial',
-        gif: 'assets/exercises/triceps/Triceps-Dips-on-Floor.gif' }
+        gif: 'assets/exercises/triceps/Triceps-Dips-on-Floor.gif' },
+      { name: 'Diamond Push Up', sets: '3 sets × 8–15 reps',
+        desc: 'A push-up with hands close together forming a diamond shape. Shifts the work from the chest to the triceps.',
+        tips: ['Touch thumbs and index fingers together under your chest', 'Keep elbows tucked close to your body', 'Lower until chest nearly touches your hands', 'Drop to your knees if full reps are too hard'],
+        yt: 'diamond push up tricep proper form tutorial',
+        gif: 'assets/exercises/triceps/Diamond-Push-Up.gif' },
+      { name: 'EZ Bar Skull Crusher', sets: '3 sets × 8–12 reps',
+        desc: 'A lying tricep extension with an EZ bar lowered behind the head. Stretches the long head of the triceps for strong growth.',
+        tips: ['Lie on a flat bench with a close grip on the EZ bar', 'Keep upper arms still and pointed slightly back', 'Lower the bar behind your head by bending the elbows', 'Extend fully and squeeze the triceps at the top'],
+        yt: 'ez bar skull crusher proper form tutorial',
+        gif: 'assets/exercises/triceps/EZ-Bar-Skull-Crusher.gif' },
+      { name: 'Assisted Tricep Dip', sets: '3 sets × 8–12 reps',
+        desc: 'A dip on an assisted machine where a counterweight supports part of your bodyweight. A safe way to build toward full bodyweight dips.',
+        tips: ['Kneel on the pad and grip the dip handles', 'Keep torso upright to focus on the triceps', 'Lower until elbows reach about 90 degrees', 'Press up to full lockout — reduce assistance as you progress'],
+        yt: 'assisted dip machine tricep tutorial',
+        gif: 'assets/exercises/triceps/Assisted-Triceps-Dip-Machine.gif' }
     ]
   },
   forearms: {
@@ -385,7 +440,17 @@ export const exerciseData = {
         desc: 'A lunge stepping backward instead of forward. Easier on the knees and places more load on the quads and glutes.',
         tips: ['Step backward into the lunge', 'Back knee drops toward the floor', 'Keep torso upright', 'Drive through the front heel to return'],
         yt: 'reverse lunge proper form tutorial',
-        gif: 'assets/exercises/quads/Reverse-Lunge-Knee (1).gif' }
+        gif: 'assets/exercises/quads/Reverse-Lunge-Knee (1).gif' },
+      { name: 'Kettlebell Goblet Squat', sets: '3 sets × 10–12 reps',
+        desc: 'A goblet squat holding a kettlebell by the horns at your chest. The front load keeps you upright and builds the quads and glutes.',
+        tips: ['Hold the kettlebell by the handle close to your chest', 'Feet shoulder-width, toes slightly out', 'Squat deep with elbows between the knees', 'Drive up through the whole foot, chest tall'],
+        yt: 'kettlebell goblet squat proper form tutorial',
+        gif: 'assets/exercises/quads/Kettlebell-Goblet-Squat.gif' },
+      { name: 'Standing Quad Stretch', sets: '2–3 sets × 30 sec per leg',
+        desc: 'A standing stretch with the rear foot resting on a bench. Lengthens the quads and hip flexors — useful after leg day or long periods of sitting.',
+        tips: ['Stand tall with your back foot resting on a bench behind you', 'Tuck your hips under slightly to deepen the stretch', 'Keep your torso upright — do not lean forward', 'Breathe slowly and hold without bouncing'],
+        yt: 'rear foot elevated quad hip flexor stretch',
+        gif: 'assets/exercises/quads/Standing-Quad-Stretch.gif' }
     ]
   },
   hamstrings: {
@@ -405,7 +470,32 @@ export const exerciseData = {
         desc: 'The seated position keeps the hamstrings stretched, increasing activation compared to lying curls.',
         tips: ['Adjust pad to just above the ankle', 'Keep hips pressed into the seat', 'Full extension before each rep', 'Squeeze at peak contraction'],
         yt: 'seated leg curl hamstring tutorial',
-        gif: 'assets/exercises/hamstrings/Seated-Leg-Curl.gif' }
+        gif: 'assets/exercises/hamstrings/Seated-Leg-Curl.gif' },
+      { name: 'Dumbbell Romanian Deadlift', sets: '3 sets × 10–12 reps',
+        desc: 'A Romanian deadlift with dumbbells. Easier to set up than a barbell and lets the weights follow a natural path along the legs.',
+        tips: ['Hold dumbbells in front of your thighs', 'Soft bend in the knees, push hips straight back', 'Lower until you feel a strong hamstring stretch', 'Squeeze glutes to stand back up, back flat throughout'],
+        yt: 'dumbbell romanian deadlift proper form tutorial',
+        gif: 'assets/exercises/hamstrings/Dumbbell-Romanian-Deadlift.gif' },
+      { name: 'Trap Bar Deadlift', sets: '3–4 sets × 5–8 reps',
+        desc: 'A deadlift using a hexagon-shaped bar you stand inside. Puts the weight in line with your body, making it easier on the lower back while still loading the whole posterior chain.',
+        tips: ['Stand in the center of the bar, grip the side handles', 'Hips down, chest up, back flat', 'Push the floor away and stand up tall', 'Lower with control along the same path'],
+        yt: 'trap bar deadlift proper form tutorial',
+        gif: 'assets/exercises/hamstrings/Trap-Bar-Deadlift.gif' },
+      { name: 'Machine Deadlift', sets: '3–4 sets × 8–10 reps',
+        desc: 'A plate-loaded deadlift machine with a fixed path. Trains the deadlift pattern with less balance and technique demand than a free barbell.',
+        tips: ['Stand centered with feet hip-width apart', 'Hinge at the hips and grip the handles', 'Keep your back flat and chest up', 'Drive through your heels to stand, then lower slowly'],
+        yt: 'lever deadlift machine tutorial',
+        gif: 'assets/exercises/hamstrings/Machine-Deadlift.gif' },
+      { name: 'Glute Ham Raise', sets: '3 sets × 6–10 reps',
+        desc: 'An advanced bodyweight exercise on a GHD bench. Works the hamstrings at both the knee and the hip — one of the toughest hamstring exercises.',
+        tips: ['Lock your ankles under the pads, knees on the pad', 'Start upright and lower your body forward slowly', 'Pull yourself back up with the hamstrings', 'Use your hands to push off the floor if needed at first'],
+        yt: 'glute ham raise GHD proper form tutorial',
+        gif: 'assets/exercises/hamstrings/Glute-Ham-Raise.gif' },
+      { name: 'Cable Assisted Nordic Curl', sets: '3 sets × 5–8 reps',
+        desc: 'A kneeling Nordic hamstring curl where holding a cable takes off part of your bodyweight. Builds very strong hamstrings and helps protect against hamstring injuries.',
+        tips: ['Kneel with ankles anchored under the pad', 'Hold the cable bar to support part of your weight', 'Lower your body forward slowly, keeping hips straight', 'Use the hamstrings to pull back up to kneeling'],
+        yt: 'assisted nordic hamstring curl tutorial',
+        gif: 'assets/exercises/hamstrings/Cable-Assisted-Nordic-Curl.gif' }
     ]
   },
   glutes: {
@@ -440,7 +530,17 @@ export const exerciseData = {
         desc: 'A glute kickback using the Smith machine bar. The fixed path allows heavy, controlled hip extension targeting the gluteus maximus.',
         tips: ['Place one foot on the bar and push it up and back', 'Keep your core braced and avoid excessive lower back arch', 'Focus on squeezing the glute at the top of the movement', 'Use a slow controlled tempo on the way down'],
         yt: 'smith machine kickback glute exercise tutorial',
-        gif: 'assets/exercises/glutes/Smith-Machine-Reverse-Kickback.gif' }
+        gif: 'assets/exercises/glutes/Smith-Machine-Reverse-Kickback.gif' },
+      { name: 'Cable Pull Through', sets: '3 sets × 12–15 reps',
+        desc: 'A hip hinge facing away from a low cable with a rope between your legs. Teaches the hinge pattern and loads the glutes with constant tension.',
+        tips: ['Stand facing away from a low cable, rope between your legs', 'Hinge at the hips — push your butt back', 'Snap the hips forward to stand up tall', 'Squeeze glutes hard at the top — do not lean back'],
+        yt: 'cable pull through glute exercise tutorial',
+        gif: 'assets/exercises/glutes/Cable-Pull-Through.gif' },
+      { name: 'Band Pull Through', sets: '3 sets × 15–20 reps',
+        desc: 'The resistance band version of the pull through. A great home or warm-up glute exercise that teaches a strong hip hinge.',
+        tips: ['Anchor the band low behind you', 'Hold the band between your legs and step forward', 'Hinge back, then drive the hips forward', 'Squeeze glutes at the top and keep your back flat'],
+        yt: 'band pull through glute exercise tutorial',
+        gif: 'assets/exercises/glutes/Band-Pull-Through.gif' }
     ]
   },
   calves: {
@@ -465,7 +565,17 @@ export const exerciseData = {
         desc: 'A simple standing calf raise holding dumbbells. Can be done anywhere with minimal equipment.',
         tips: ['Hold dumbbells at your sides', 'Rise onto the balls of your feet', 'Squeeze hard at the top', 'Use a step for extra range of motion'],
         yt: 'dumbbell calf raise exercise tutorial',
-        gif: 'assets/exercises/calves/Dumbbell-Calf-Raise.gif' }
+        gif: 'assets/exercises/calves/Dumbbell-Calf-Raise.gif' },
+      { name: 'Dumbbell Seated Calf Raise', sets: '3–4 sets × 15–20 reps',
+        desc: 'A seated calf raise with dumbbells resting on the knees. Targets the soleus without needing a machine.',
+        tips: ['Sit on a bench with the balls of your feet on a plate or step', 'Rest dumbbells on your thighs just above the knees', 'Lower heels for a full stretch', 'Rise as high as possible and squeeze'],
+        yt: 'dumbbell seated calf raise tutorial',
+        gif: 'assets/exercises/calves/Dumbbell-Seated-Calf-Raise.gif' },
+      { name: 'Hack Machine Calf Raise', sets: '3–4 sets × 12–15 reps',
+        desc: 'A standing calf raise on the hack squat machine. The shoulder pads let you load the calves heavily while keeping the back supported.',
+        tips: ['Stand with the balls of your feet on the edge of the platform', 'Keep knees straight but not locked', 'Lower heels slowly for a deep stretch', 'Push up onto your toes and pause at the top'],
+        yt: 'hack squat machine calf raise tutorial',
+        gif: 'assets/exercises/calves/Hack-Machine-Calf-Raise.gif' }
     ]
   },
   adductors: {
@@ -575,7 +685,22 @@ export const exerciseData = {
         desc: 'A side plank with the top leg raised and a dumbbell on the top hip, targeting obliques, gluteus medius, and deep core stabilizers. An advanced anti-lateral-flexion exercise.',
         tips: ['Keep body in a straight line \u2014 do not let hips sag', 'Stack shoulder directly over elbow or hand', 'Raise top leg to increase stability demand on the oblique', 'Start without the dumbbell to master balance first'],
         yt: 'single leg side plank dumbbell side bridge exercise form',
-        gif: 'assets/exercises/core/Single-Leg-Dumbbell-Side-Bridge.gif' }
+        gif: 'assets/exercises/core/Single-Leg-Dumbbell-Side-Bridge.gif' },
+      { name: 'Ab Wheel Rollout', sets: '3 sets × 8–12 reps',
+        desc: 'Kneeling with an ab wheel, you roll forward and pull back using your core. One of the most challenging anti-extension exercises for the whole abdominal wall.',
+        tips: ['Start on your knees with the wheel under your shoulders', 'Brace your abs and roll out slowly — do not let your lower back sag', 'Only go as far as you can control', 'Pull back by squeezing the abs, not by bending at the hips'],
+        yt: 'ab wheel rollout proper form tutorial',
+        gif: 'assets/exercises/core/Ab-Wheel-Rollout.gif' },
+      { name: 'Band V-Up', sets: '3 sets × 10–15 reps',
+        desc: 'Lying flat, you lift your arms and legs together to meet over your hips, with a band adding resistance. Works the upper and lower abs in one movement.',
+        tips: ['Start lying flat with arms overhead and legs straight', 'Lift arms and legs at the same time to meet in the middle', 'Keep legs as straight as you can', 'Lower slowly without letting your feet touch the floor'],
+        yt: 'v-up ab exercise proper form tutorial',
+        gif: 'assets/exercises/core/Band-V-Up.gif' },
+      { name: '45° Side Bend', sets: '3 sets × 12–15 reps per side',
+        desc: 'Performed sideways on a 45° hyperextension bench, you lower your torso to the side and lift back up. Strongly targets the obliques through a long range of motion.',
+        tips: ['Lie sideways on the bench with hips on the pad and feet locked in', 'Hands behind your head or crossed on your chest', 'Lower your torso sideways slowly', 'Lift back up using the side abs — do not twist'],
+        yt: '45 degree side bend oblique hyperextension bench',
+        gif: 'assets/exercises/core/45-Degree-Side-Bend.gif' }
     ]
   }
 };
